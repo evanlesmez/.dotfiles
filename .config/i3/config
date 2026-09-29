@@ -221,9 +221,9 @@ bar {
 
 for_window [window_role="pop-up"]                       floating enable
 
-gaps inner 10
-# gaps outer 20
-
+gaps inner 5
+gaps outer -6
+smart_gaps on
 # For auto mounting USBs
 exec --no-startup-id udiskie --tray
 
@@ -236,3 +236,6 @@ exec --no-startup-id imwheel --kill
 # exec_always --no-startup-id ~/.myfehbg
 exec_always --no-startup-id ~/.random-fehbg ~/Pictures/Backgrounds/
 exec_always --no-startup-id picom
+
+assign [class="(?i)librewolf-agent"] 9
+no_focus [class="(?i)librewolf-agent"]
