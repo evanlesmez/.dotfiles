@@ -1,0 +1,19 @@
+# Font
+font-family = IoskeleyMonoTerm Nerd Font
+font-style = Regular
+font-size = 10.5
+
+# Window (i3 + Alacritty parity)
+window-decoration = none
+maximize = true
+background-opacity = 0.99
+window-padding-x = 4
+window-padding-y = 0
+window-padding-balance = true
+confirm-close-surface = false
+
+# Input & clipboard
+mouse-scroll-multiplier = 1
+copy-on-select = clipboard
+
+theme = Desert

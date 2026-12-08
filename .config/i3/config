@@ -32,6 +32,7 @@ exec --no-startup-id dex --autostart --environment i3
 # and nm-applet is a desktop environment-independent system tray GUI for it.
 exec --no-startup-id nm-applet
 
+
 # use these keys for focus, movement, and resize directions when reaching for
 # the arrows is not convenient
 set $up k
@@ -47,7 +48,7 @@ floating_modifier $mod
 tiling_drag modifier titlebar
 
 # start a terminal
-bindsym $mod+Return exec alacritty
+bindsym $mod+Return exec ghostty
 
 # kill focused window
 bindsym $mod+Shift+q kill
@@ -220,6 +221,8 @@ bar {
 }
 
 for_window [window_role="pop-up"]                       floating enable
+for_window [class="^zoom$"]                              floating enable
+for_window [class="^zoom$" title="^(Meeting|Meeting chat|Zoom Workplace.*)$"] floating disable
 
 gaps inner 5
 gaps outer -6
@@ -232,6 +235,7 @@ exec --no-startup-id ~/.scripts/set-mouse-flat-accel.sh
 # Multiply trackball wheel notches in Alacritty (see ~/.imwheelrc)
 exec --no-startup-id imwheel --kill
 
+
 # choose between specific bg or random
 # exec_always --no-startup-id ~/.myfehbg
 exec_always --no-startup-id ~/.random-fehbg ~/Pictures/Backgrounds/
@@ -239,3 +243,6 @@ exec_always --no-startup-id picom
 
 assign [class="(?i)librewolf-agent"] 9
 no_focus [class="(?i)librewolf-agent"]
+
+# activity watcher
+exec --no-startup-id aw-qt
